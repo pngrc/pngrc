@@ -1,1 +1,1 @@
-Platform engineer. Most of my work lives in private repositories.
+Platform engineer. My work lives in private company repositories.
